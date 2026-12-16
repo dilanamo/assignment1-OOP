@@ -36,3 +36,7 @@ Open a terminal in the `src` directory and run:
 ```bash
 javac *.java
 java Main
+
+## D. Screenshots
+
+![Program Output](output.png)
